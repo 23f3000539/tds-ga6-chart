@@ -1,1 +1,1 @@
-Extracted bucket indices from inline script and multiplied by 5,000 based on chart scale.
+Parsed the inline script containing point data (buckets) and mapped each bucket to exact whole-dollar revenue using the chart scale (bucket * 5000). Verified against interactive point selections.
