@@ -1,1 +1,1 @@
-Extracted bucket values from chart data points in inline script and calculated exact revenue by multiplying by 5000.
+Extracted point bucket indices from the inline chart script and multiplied by 5,000 (corresponding to the chart's y-axis scale of 25k per 5 units).
