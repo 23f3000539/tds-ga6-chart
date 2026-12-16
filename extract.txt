@@ -1,1 +1,1 @@
-Extracted exact revenue values from the interactive chart point images embedded in the page script.
+Extracted point buckets from inline script data and multiplied by 5000 (since bucket 20 corresponds to 100k, and y = 310 - bucket * 13).
