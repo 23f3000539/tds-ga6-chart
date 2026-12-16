@@ -1,1 +1,1 @@
-Extracted exact values from the chart JSON points data.
+Extracted bucket values from chart data points in inline script and calculated exact revenue by multiplying by 5000.
