@@ -1,1 +1,1 @@
-Extracted exact revenue values from the interactive chart inline script images via DOM rendering and inspection.
+Extracted exact revenue values from the interactive chart point images embedded in the page script.
