@@ -1,1 +1,1 @@
-Parsed the inline script containing point data (buckets) and mapped each bucket to exact whole-dollar revenue using the chart scale (bucket * 5000). Verified against interactive point selections.
+Parsed point buckets from inline chart script and multiplied by 5,000 to get exact daily revenues.
