@@ -1,1 +1,1 @@
-Extracted exact chart point buckets from inline script data and multiplied by 5,000. Verified against chart visuals and tooltips.
+Extracted data points and buckets from inline script JSON, mapped buckets to exact whole-dollar revenue values via y-axis scaling (bucket * 5000), verified against chart visual elements.
