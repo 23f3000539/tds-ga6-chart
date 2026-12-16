@@ -1,1 +1,1 @@
-Extracted point bucket indices from the inline chart script and multiplied by 5,000 (corresponding to the chart's y-axis scale of 25k per 5 units).
+Extracted bucket indices from inline script and multiplied by 5,000 based on chart scale.
