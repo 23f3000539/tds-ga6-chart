@@ -1,1 +1,1 @@
-Extracted data points and buckets from inline script in the chart page, mapped bucket * 5000 to whole-dollar USD revenue values.
+Extracted chart data points and buckets from inline script, mapping bucket * 5000 to exact whole-dollar USD revenue values.
