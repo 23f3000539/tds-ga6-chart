@@ -1,1 +1,1 @@
-Extracted point buckets from inline script and multiplied by 5000.
+Extracted the exact chart point buckets from the inline JavaScript object and multiplied by 5,000 (corresponding to the 25k/65px y-axis scale). Verified each point against the rendered tooltip image and chart visuals.
