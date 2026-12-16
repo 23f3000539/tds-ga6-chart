@@ -1,1 +1,1 @@
-Extracted point buckets from inline script data and multiplied by 5000 (since bucket 20 corresponds to 100k, and y = 310 - bucket * 13).
+Extracted exact values from the chart JSON points data.
