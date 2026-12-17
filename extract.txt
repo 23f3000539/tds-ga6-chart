@@ -1,1 +1,1 @@
-Extracted chart data points and buckets from inline script, mapping bucket * 5000 to exact whole-dollar USD revenue values.
+Extracted the 12 data points from the inline script points array. Each point contains a base64 encoded PNG image displaying the exact whole-dollar revenue in a 3x3 block pixel font. Rendered each image to a canvas, rasterized the 7x32 pixel block grid, separated the individual digits by empty columns, matched each digit pattern against the 0-9 glyph templates, and parsed the exact 5-digit integer revenue for dates D01 through D12.
